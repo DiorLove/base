@@ -1,0 +1,22 @@
+[package]
+name = "predx-node"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "predx-node"
+path = "src/main.rs"
+
+[dependencies]
+predx-primitives.workspace = true
+predx-sequencer.workspace = true
+predx-rpc.workspace = true
+predx-consensus.workspace = true
+predx-storage.workspace = true
+predx-state.workspace = true
+predx-bridge.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+anyhow.workspace = true
+clap = "4"

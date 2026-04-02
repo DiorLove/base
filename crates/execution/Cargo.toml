@@ -1,0 +1,15 @@
+[package]
+name = "predx-execution"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+predx-primitives.workspace = true
+predx-state.workspace = true
+predx-storage.workspace = true
+revm.workspace = true
+rayon.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+parking_lot.workspace = true
+dashmap.workspace = true

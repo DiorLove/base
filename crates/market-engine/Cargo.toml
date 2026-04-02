@@ -1,0 +1,12 @@
+[package]
+name = "predx-market-engine"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+predx-primitives.workspace = true
+predx-escrow.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+parking_lot.workspace = true
+crossbeam.workspace = true

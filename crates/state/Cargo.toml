@@ -1,0 +1,15 @@
+[package]
+name = "predx-state"
+description = "State management with Merkle Patricia Trie for PredX Chain"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+predx-primitives = { workspace = true }
+predx-storage = { workspace = true }
+serde = { workspace = true }
+borsh = { workspace = true }
+sha3 = { workspace = true }
+thiserror = { workspace = true }
+parking_lot = { workspace = true }
+tracing = { workspace = true }

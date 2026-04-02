@@ -1,0 +1,17 @@
+[package]
+name = "predx-storage"
+description = "Storage layer for PredX Chain (RocksDB backend)"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+predx-primitives = { workspace = true }
+rocksdb = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+borsh = { workspace = true }
+bytes = { workspace = true }
+thiserror = { workspace = true }
+parking_lot = { workspace = true }
+tracing = { workspace = true }
+tempfile = "3"

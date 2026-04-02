@@ -1,0 +1,17 @@
+[package]
+name = "predx-rpc"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+predx-primitives.workspace = true
+predx-state.workspace = true
+predx-storage.workspace = true
+predx-sequencer.workspace = true
+predx-market-engine.workspace = true
+predx-escrow.workspace = true
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true

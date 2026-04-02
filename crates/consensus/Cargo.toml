@@ -1,0 +1,10 @@
+[package]
+name = "predx-consensus"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+predx-primitives.workspace = true
+tokio.workspace = true
+thiserror.workspace = true
+tracing.workspace = true

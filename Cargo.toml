@@ -1,0 +1,90 @@
+[workspace]
+members = [
+    "crates/primitives",
+    "crates/escrow",
+    "crates/execution",
+    "crates/sequencer",
+    "crates/market-engine",
+    "crates/consensus",
+    "crates/state",
+    "crates/rpc",
+    "crates/bridge",
+    "crates/prover",
+    "crates/oracle",
+    "crates/gas",
+    "crates/storage",
+    "crates/node",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+rust-version = "1.81"
+
+[workspace.dependencies]
+# Internal crates
+predx-primitives = { path = "crates/primitives" }
+predx-escrow = { path = "crates/escrow" }
+predx-execution = { path = "crates/execution" }
+predx-sequencer = { path = "crates/sequencer" }
+predx-market-engine = { path = "crates/market-engine" }
+predx-consensus = { path = "crates/consensus" }
+predx-state = { path = "crates/state" }
+predx-rpc = { path = "crates/rpc" }
+predx-bridge = { path = "crates/bridge" }
+predx-prover = { path = "crates/prover" }
+predx-oracle = { path = "crates/oracle" }
+predx-gas = { path = "crates/gas" }
+predx-storage = { path = "crates/storage" }
+predx-node = { path = "crates/node" }
+
+# Ethereum / EVM
+alloy-primitives = "0.8"
+alloy-rlp = "0.3"
+revm = "19"
+
+# Serialization
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+borsh = { version = "1", features = ["derive"] }
+
+# Async runtime
+tokio = { version = "1", features = ["full"] }
+
+# Storage
+rocksdb = "0.22"
+
+# Crypto
+sha3 = "0.10"
+k256 = { version = "0.13", features = ["ecdsa"] }
+rand = "0.8"
+
+# Logging / tracing
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+# Error handling
+thiserror = "2"
+anyhow = "1"
+
+# Misc
+bytes = "1"
+hex = "0.4"
+parking_lot = "0.12"
+dashmap = "6"
+crossbeam = "0.8"
+rayon = "1"
+
+# Testing
+criterion = { version = "0.5", features = ["html_reports"] }
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+
+[profile.bench]
+inherits = "release"
+debug = true
