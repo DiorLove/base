@@ -1,0 +1,23 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "PredX Node",
+      "runtimeExecutable": "cargo",
+      "runtimeArgs": ["run", "--package", "predx-node"],
+      "port": 8545
+    },
+    {
+      "name": "PredX Node (Release)",
+      "runtimeExecutable": "cargo",
+      "runtimeArgs": ["run", "--package", "predx-node", "--release"],
+      "port": 8545
+    },
+    {
+      "name": "Cargo Watch (Dev)",
+      "runtimeExecutable": "cargo",
+      "runtimeArgs": ["watch", "-x", "check"],
+      "port": 0
+    }
+  ]
+}
